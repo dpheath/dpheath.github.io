@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Daniel Heath</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+    <link rel='stylesheet' href='https://fonts.googleapis.com/css?family=Roboto'>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" />
+	<meta name="google-site-verification" content="SVrpuGZSbVkb2XoyP4knGOXbnWpaEQSOQ1b_H1R67r4" />
+    <style>
+      html,body,h1,h2,h3,h4,h5,h6 {font-family: "Roboto", sans-serif}
+    </style>
+    <style type="text/css">
+      .mobileShow { display: none;}
+      /* Smartphone Portrait and Landscape */
+      @media only screen
+      and (min-device-width : 320px)
+      and (max-device-width : 480px){ .mobileShow { display: inline;}}
+    </style>
+    <style type="text/css">
+      .mobileHide { display: inline;}
+      /* Smartphone Portrait and Landscape */
+      @media only screen
+      and (min-device-width : 320px)
+      and (max-device-width : 480px){  .mobileHide { display: none;}}
+    </style>
+
+    <style>
+      p.big {
+        margin-top: 0.6em ;
+        margin-bottom: 0.6em ;
+      } 
+    </style>
+    <style>
+      img {
+        width: 100%;
+        object-fit: cover;
+      }
+    </style>
+    <style>
+      a:link {
+        color: #73a3cd;
+        background-color: transparent;
+        text-decoration: none;
+      }
+
+      a:visited {
+        color: #73a3cd;
+        background-color: transparent;
+        text-decoration: none;
+      }
+
+      a:hover {
+        color: #73a3cd;
+        background-color: transparent;
+        text-decoration: underline;
+      }
+    </style> 
+
+<style>
+body {
+  margin: 0;
+  padding: 0;
+}
+
+
+ul#navbar {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  display: flex;          /* horizontal on desktop */
+  justify-content: flex-end;
+  flex-wrap: wrap;
+}
+
+ul#navbarMob {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  display: flex;        
+  justify-content: flex-end;
+  flex-wrap: wrap;
+}
+
+ul#navbar li {
+  position: relative;
+}
+
+ul#navbarMob li {
+  position: relative;
+}
+
+ul#navbar li a {
+  display: block;
+  color: #73A3CD;
+  padding: 5px 16px;
+  text-decoration: none;
+  font-size: 24px;
+}
+
+ul#navbarMob li a {
+  display: block;
+  color: #73A3CD;
+  padding: 5px 16px;
+  text-decoration: none;
+  font-size: 24px;
+}
+
+
+ul#navbar li a:hover {
+  background-color: #6C2A90;
+  text-decoration: underline;
+}
+
+ul#navbarMob li a:hover {
+  background-color: #6C2A90;
+  text-decoration: underline;
+}
+
+/* Style the dropdown button */
+.dropbtn {
+  background-color: #9C27B0;
+  color: #73A3CD;
+  padding: 5px 16px;
+  font-size: 24px;
+  border: none;
+  cursor: pointer;
+  display: block;
+  width: 100%;
+  text-align: left;
+}
+
+/* Dropdown content */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #9C27B0;
+  width: 100%;
+  overflow:auto;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Links inside dropdown content */
+ul#navbar .dropdown-content li a {
+  color: #73A3CD;
+  padding: 14px 16px;
+  text-decoration: none;
+  display: block;
+  font-size: 18px;
+  text-align: left;
+
+}
+
+ul#navbarMob .dropdown-content li a {
+  color: #73A3CD;
+  padding: 14px 16px;
+  text-decoration: none;
+  display: block;
+  font-size: 18px;
+  text-align: left;
+
+}
+
+/* Change color of dropdown links on hover */
+.dropdown-content a:hover {
+  background-color: #6C2A90;
+  text-decoration: underline;
+}
+
+/* Show the dropdown content on hover */
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+/* Change background color of dropdown button on hover */
+.dropdown:hover .dropbtn {
+  background-color: #6C2A90;
+}
+
+/* Hamburger Button - hidden on desktop */
+.hamburger {
+  display: none;
+  background-color: #9C27B0;
+  color: #73A3CD;
+  font-size: 30px;
+  border: none;
+  cursor: pointer;
+  padding: 5px 16px;
+}
+
+/* Mobile Styles */
+@media only screen and (max-width: 768px) {
+  .hamburger {
+    display: block;
+  }
+
+  ul#navbar {
+    flex-direction: column; 
+    align-items: flex-start;
+    display: none;
+    width: 100%;
+  }
+  
+  ul#navbarMob {
+    flex-direction: column;  
+    align-items: flex-start;
+    display: none;
+    width: 100%;
+    width: 100%;
+  }
+
+  ul#navbar.open {
+    display: flex;
+  }
+  
+  ul#navbarMob.open {
+    display: flex;
+  }
+
+  .dropdown-content {
+    position: static;     
+    display: none;
+    width: 100%;
+    background-color: #9C27B0;
+  }
+
+  .dropdown:hover .dropdown-content {
+    display: block;
+  }
+
+  ul#navbar li,
+  ul#navbarMob li {
+    width: 100%;
+  }
+
+  ul#navbar li a,
+  ul#navbarMob li a {
+    width: 100%;
+    text-align: left;
+  }
+
+}
+
+</style>
+
+  </head>
+<body class="w3-light-grey">
+
+<!-- Page Container -->
+<div class="w3-content w3-margin-top" style="max-width:1400px;">
+
+<!-- This is awful but I can't fix it right now -->
+
+<div class="desktop">
+<div class="mobileHide">
+  <header class="w3-container w3-center w3-margin-top">
+  <div class="w3-display-container" style="max-width:1400px;">
+  <div class="w3-card w3-purple", style="max-width:1400px; text-align: right;">
+    <div class="navbar-container">
+    <!-- Hamburger Menu for Small Screen -->
+    <button class="hamburger" onclick="toggleMenu()">☰</button>
+    
+    <ul id="navbar">
+      <li><a href="index.html">[Home]</a></li>
+      <li><a href="research.html">[Research]</a></li>
+      <li><a href="spotted.html">[Where I've been]</a></li>
+      <li class="dropdown">
+        <button class="dropbtn">Crosswords
+		  <i class="fa fa-caret-down"></i>
+		</button>
+		<ul class="dropdown-content">
+		  <li><a href="crosswords.html">[Crosswords]</a></li>
+		  <li><a href="advent2025.html">[Advent 2025]</a></li>
+		  <li><a href="">[Advent 2026]</a></li>
+		</ul>
+      </li>
+    </ul>
+  </div>
+  </div>
+  </div>
+  </header>
+  
+
+
+</div>
+
+<div class="mobileShow">
+  <header class="w3-container w3-center w3-margin-top">
+  <div class="w3-display-container" style="max-width:1400px;">
+  <div class="w3-card w3-purple", style="max-width:1400px; text-align: right;">
+    <div class="navbar-container">
+    <!-- Hamburger Menu for Small Screen -->
+    <button class="hamburger" onclick="toggleMenuMob()">☰</button>
+    
+    <ul id="navbarMob">
+      <li><a href="index.html">[Home]</a></li>
+      <li><a href="research.html">[Research]</a></li>
+      <li><a href="spotted.html">[Where I've been]</a></li>
+      <li class="dropdown">
+        <button class="dropbtn">Crosswords
+		  <i class="fa fa-caret-down"></i>
+		</button>
+		<ul class="dropdown-content">
+		  <li><a href="crosswords.html">[Crosswords]</a></li>
+		  <li><a href="advent2025.html">[Advent 2025]</a></li>
+		  <li><a href="">[Advent 2026]</a></li>
+		</ul>
+      </li>
+    </ul>
+  </div>
+  </div>
+  </div>
+  </header>
+  
+
+
+</div>  
+
+</div>
+  <!-- The Grid -->
+  <div class="w3-row-padding">
+    <div class="desktop">
+      <!-- Left Column -->
+      <div class="mobileHide">
+        <div class="w3-col" style="width:260px">
+        <div class="w3-white w3-text-grey w3-card-4">
+          <div class="w3-display-container">
+            <img src="advent2026.png" style="width:100%" alt="Advent 2026">
+          </div>
+          <div class="w3-container">
+            <p><center><i class="fa fa-home fa-fw w3-margin-right w3-large w3-text-purple"></i><br>
+			Office 2.116<br>
+			Alan Turing Building<br>
+			Manchester<br>
+			M13 9PY<br>
+			///going.shut.grapes
+			</center></p>
+			<p><center><i class="fa fa-envelope fa-fw w3-margin-right w3-large w3-text-purple"></center></i><center>daniel.heath-2@manchester.ac.uk</center></p>
+            <hr>
+          </div>          
+        </div><br>
+        <p><center>This information on this page was last updated on <span id="lastmod"></span></p>
+      <!-- End Left Column -->
+  
+    </div>
+  </div>
+    <!-- Right Column -->
+    <div class="w3-rest">
+      <!-- Mobile Hidden -->
+      <div class="mobileHide">
+        <img object-fit: cover; src="manchester.png" alt="Manchester" width="128" height="128">
+      </div>
+      <div class="w3-container w3-card w3-white w3-margin-bottom">
+		<div class="mobileShow">
+			<h2 class="w3-text-grey"><i class="fas fa-solid fa-candy-cane fa-spin fa-fw w3-margin-right w3-xxlarge w3-text-purple"></i>Cryptic Advent 2026 </h2>
+		</div>
+		<div class="mobileHide">
+			<h2 class="w3-text-grey"><i class="fas fa-solid fa-candy-cane fa-spin fa-fw w3-margin-right w3-xxlarge w3-text-purple"></i>Cryptic Advent 2026 <i class="fas fa-solid fa-snowman fa-spin fa-fw w3-margin-right w3-xxlarge w3-text-purple"></i></h2>
+		</div>
+		<p>Welcome to Cryptic Advent 2026! This is a 24-day cryptic crossword puzzle <b>suitable for total beginners and experienced solvers</b> of cryptic crosswords. This year, the crossword has been set by myself and <a href="https://sites.google.com/view/alden-paige", rel="noopener noreferrer">my co-conspirator <b>Pegg</b></a>. For my normal cryptics, please see my <a href="crosswords.html", rel="noopener noreferrer">Crosswords</a> page.</p>
+		
+		<p>The grid is available below. For the PDF, we recommend printing landscape. For Google Sheets, go to File -> Make a Copy to fill in the grid.</p>
+		
+        <p>Daily, 3-4 new cryptic clues will be released without any information on location... those details and the clue's difficulty become available the following day. Two days after a clue releases, you will get some hints on how to solve it. This is heavily inspired by (i.e. we've blantantly stolen the idea of) <a href="https://www.danielpeake.com/?page_id=426", rel="noopener noreferrer">Daniel Peake's PUZZLEVENT 2024</a>, and follows on from <a href="advent2025.html", rel="noopener noreferrer">last year's cryptic advent</a>.</p>
+		
+		<p> At the end of the event, the first person to send us a completed grid will, once again, recieve absolutely nothing.</p>
+
+
+<!-- <span style="color: purple">[Day 14]</span> <a href="crosswords/14.pdf", target="_blank", rel="noopener noreferrer">Cryptic Crossword #14</a>, <span style="color: purple">24-02-2025</span>. <b>**NEW**</b><br> -->
+
+<p>
+<span style="color: purple">&ensp;[Day 0]</span> <b>See the grid here!</b> <a href="advent26/grid.pdf", target="_blank", rel="noopener noreferrer", style="color: green">[PDF]</a> <a href="https://docs.google.com/spreadsheets/d/10xkAxIq-fRp45jtQ2KEMNlcsgVZchAGHgOJ1tDCqYqw/edit?usp=sharing", target="_blank", rel="noopener noreferrer", style="color: green">[Google Sheets]</a><br>
+
+</p>
+
+ 
+      </div>
+	 
+    <!-- End Right Column -->
+    </div>
+    
+  <!-- End Grid -->
+  </div>
+  
+  <!-- End Page Container -->
+</div>
+<!-- Footer -->
+<footer class="w3-container w3-purple w3-center w3-margin-top">
+  <p></p><!-- End footer -->
+ </footer>
+
+
+<script>
+var date = new Date(document.lastModified);
+date = formatAsUKDate(date);
+document.getElementById("lastmod").innerHTML = date;
+
+function formatAsUKDate(date) {
+  var day = padWithZero(date.getDate(), 2);
+  var month = padWithZero(date.getMonth()+1, 2);
+  var year = date.getFullYear();
+  var hour = padWithZero(date.getHours(), 2);
+  var minute = padWithZero(date.getMinutes(), 2);
+  if (date.getHours() >= 12) {
+  	timehalf = 'pm';
+  } else {
+  	timehalf = 'am';
+  }
+  
+  
+  return  day + '-' + month + '-' + year + ' at ' + hour + ':' + minute + timehalf + '.';
+}
+
+function padWithZero(str, minLength) {
+  str = String(str);
+  while (str.length < minLength) {
+    str = '0' + str;
+  }
+  return str;
+}
+
+function toggleMenu() {
+  const navbar = document.getElementById("navbar");
+  navbar.classList.toggle("open");
+}
+
+function toggleMenuMob() {
+  const navbar = document.getElementById("navbarMob");
+  navbar.classList.toggle("open");
+}
+
+
+</script>
+
+</body>
+</html>
