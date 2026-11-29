@@ -245,6 +245,45 @@ ul#navbarMob .dropdown-content li a {
 
 }
 
+/* Infinite scrolling banner */
+.scrolling-banner {
+  width: 100%;
+  overflow: hidden;
+  background-color: #9C27B0;
+  color: white;
+  white-space: nowrap;
+  padding: 0px 0;
+  margin: 10px 0;
+}
+
+.scrolling-banner-content {
+  display: inline-block;
+  padding-left: 100%;
+  animation: scroll-left 20s linear infinite;
+}
+
+.scrolling-banner-content span {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+@keyframes scroll-left {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  .scrolling-banner-content {
+    animation: none;
+  }
+}
+
 </style>
 
 
@@ -255,6 +294,18 @@ ul#navbarMob .dropdown-content li a {
 
 <!-- Page Container -->
 <div class="w3-content w3-margin-top" style="max-width:1400px;", id="home">
+
+
+<!-- Infinite Scrolling Banner for Desktop only -->
+<div class="desktop">
+	<div class="mobileHide">
+		<div class="scrolling-banner">
+		  <div class="scrolling-banner-content">
+			<span><i class="fas fa-solid fa-snowman fa-fw w3-margin-right"></i>Cryptic Advent 2026 is underway <a href="advent", target="_blank", rel="noopener noreferrer">here</a>! <i class="fas fa-solid fa-snowman fa-fw w3-margin-left"></i></span>
+		  </div>
+		</div>
+	</div>
+</div>
 
 <!-- This is awful but I can't fix it right now -->
 
@@ -328,6 +379,8 @@ ul#navbarMob .dropdown-content li a {
 
 
   <!-- The Grid -->
+  
+
   <div class="w3-row-padding">
 
     <div class="desktop">
